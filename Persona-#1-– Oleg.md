@@ -4,7 +4,7 @@
 
 32 years old, has his own business
 
-![This is Oleg](https://media.istockphoto.com/photos/mature-mixed-race-business-man-picture-id1059661424?s=612x612)
+![This is Oleg](https://user-images.githubusercontent.com/50288780/192195046-50b9af8b-489d-4be5-b6d4-6deb7561278d.png)
 
 Oleg owns an apartment
 
