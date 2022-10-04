@@ -22,3 +22,7 @@ To solve these problems as soon as possible
 
 ### So
 They don't have to spend their free time on this, as it is limited
+
+![Oleg-jtbd](https://user-images.githubusercontent.com/113180456/193812959-bb0b7171-a070-4930-99a7-9865914c3768.png)
+
+![Oleg-jtbd](https://user-images.githubusercontent.com/113180456/193813422-a92aa3f4-f2e2-48a1-87cf-af95255b1b0e.jpg)
