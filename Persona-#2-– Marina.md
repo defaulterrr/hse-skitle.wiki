@@ -1,4 +1,4 @@
-# Persona #1 – Marina
+# Persona #2 – Marina
 
 ## Bio
 
