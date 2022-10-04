@@ -1,5 +1,5 @@
 ## Class candidates (according to the SIAOUT criteria)
-![image](https://user-images.githubusercontent.com/49614279/193819527-f9222404-f084-41fb-a8a8-1c92a5b2b721.png) \
+![image](https://user-images.githubusercontent.com/49614279/193819737-bfc20e93-9dfb-4782-badc-ad1078dac848.png) \
 In accordance with the SIAOUT criteria, the Feedback class did not score 4 points, so it was moved to the properties of the UserAccount class.
 
 ## Class Diagram
