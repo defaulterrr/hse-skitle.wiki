@@ -3,7 +3,7 @@
 In accordance with the SIAOUT criteria, the Feedback class did not score 4 points, so it was moved to the properties of the UserAccount class.
 
 ## Class Diagram
-![image](https://user-images.githubusercontent.com/49614279/193819378-86a0f1e3-c24b-41c6-87de-98665db574a6.png)
+![image](https://user-images.githubusercontent.com/49614279/193824423-ea213185-aa98-4342-a4b1-9d61b9073394.png)
 
 #### Class UserAccount
 The main account management class
