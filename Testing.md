@@ -13,9 +13,6 @@ Report bugs. \
 Once bugs are fixed, again execute the failing test cases to verify they pass.
 
 ## 2
-Based on Levels of Testing:  provide Unit testing, Integration testing, System testing, Validation testing
-
-## 3
 Based on Testing Type: provide examples \
 ![image](https://user-images.githubusercontent.com/49614279/197003586-29a55ed8-a162-43fe-946b-cf45686f9d9b.png)
 | Type of testing  | Examples Android |
@@ -28,13 +25,13 @@ Based on Testing Type: provide examples \
 | Alpha & Betta Testing | testing an app with the help of users |
 
 
-## 4
+## 3
 Provide Tools
 Kaspresso for localization testing <br /> kotest for unit testing
 Postman for API
 
-## 5
+## 4
 Report (how to fix, how to find, how to minimize)
 
-## 6
+## 5
 Conclusion (how to minimize time, bugs,  in next project, based on experience)
