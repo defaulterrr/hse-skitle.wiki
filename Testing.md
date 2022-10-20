@@ -1,18 +1,8 @@
-## 1 
+## 1 Test cases
 [Test cases](https://docs.google.com/spreadsheets/d/1qZdclSDuHJm1TBk41TaJ0pP0QbNEF1VTzmTAQJD_b1M/edit#gid=1337405225)
 
 
-Based on SRS provide Functional Testing and Non Functional Testing: \
-Read and understand the software project documentation/guides, SRS. \
-Draft Test cases that cover Basic Requirements mentioned in the documentation. \
-Review and baseline the test cases with Team \
-Execute the test cases \
-Report bugs. \
-Once bugs are fixed, again execute the failing test cases to verify they pass.
-
-## 2
-Based on Testing Type: provide examples \
-![image](https://user-images.githubusercontent.com/49614279/197003586-29a55ed8-a162-43fe-946b-cf45686f9d9b.png)
+## 2 Testing types
 | Type of testing  | Examples Android |
 | ------------- | ------------- |
 | Unit Test  | > Test small pieces of logic for each use-case with the help of unit testing <br /> > Test localization details  |
@@ -23,7 +13,7 @@ Based on Testing Type: provide examples \
 | Alpha & Betta Testing | testing an app with the help of users |
 
 
-## 3
+## 3 Tools
 Provide Tools
 | Subject  | Tool |
 | ------------- | ------------- |
@@ -33,8 +23,8 @@ Provide Tools
 
 
 
-## 4
+## 4 Report
 Report (how to fix, how to find, how to minimize)
 
-## 5
+## 5 Conclusion
 Conclusion (how to minimize time, bugs,  in next project, based on experience)
