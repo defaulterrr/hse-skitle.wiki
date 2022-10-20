@@ -22,8 +22,8 @@ Based on Testing Type: provide examples \
 | ------------- | ------------- |
 | Unit Test  | > Test small pieces of logic for each use-case with the help of unit testing <br /> > Test localization details  |
 | API Test | Input-output tests for API  |
-| Integration Test | Content Cell  |
-| System Test | Content Cell  |
+| Integration Test | Testing the interaction of new components with the rest of the system  |
+| System Test | Manual testing of the application interface |
 | Install/uninstall Testing | testing applications for the possibility of removing the application and the system's response to the installation (appearance of a new user) / removal of the application  |
 
 
