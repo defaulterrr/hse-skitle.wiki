@@ -1,7 +1,5 @@
 ## 1 
-| Test-case description  | Test Steps | Test data | Expected results |
-| ------------- | ------------- | ------------- | ------------- |
-| Unit Test  |  | | |
+[Test cases](https://docs.google.com/spreadsheets/d/1qZdclSDuHJm1TBk41TaJ0pP0QbNEF1VTzmTAQJD_b1M/edit#gid=1337405225)
 
 
 Based on SRS provide Functional Testing and Non Functional Testing: \
@@ -31,6 +29,8 @@ Provide Tools
 | ------------- | ------------- |
 | Android App|  > Kaspresso for localization testing <br /> > kotest for unit testing <br /> > Manual Testing <br /> > lint for codestyle testing |
 | API | Postman |
+| Frontend | Selenium |
+
 
 
 ## 4
