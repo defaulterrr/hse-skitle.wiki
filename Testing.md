@@ -27,8 +27,11 @@ Based on Testing Type: provide examples \
 
 ## 3
 Provide Tools
-Kaspresso for localization testing <br /> kotest for unit testing
-Postman for API
+| Subject  | Tool |
+| ------------- | ------------- |
+| Android App|  > Kaspresso for localization testing <br /> > kotest for unit testing <br /> > Manual Testing |
+| API | Postman |
+
 
 ## 4
 Report (how to fix, how to find, how to minimize)
