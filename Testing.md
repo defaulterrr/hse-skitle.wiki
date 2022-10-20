@@ -29,7 +29,7 @@ Based on Testing Type: provide examples \
 Provide Tools
 | Subject  | Tool |
 | ------------- | ------------- |
-| Android App|  > Kaspresso for localization testing <br /> > kotest for unit testing <br /> > Manual Testing |
+| Android App|  > Kaspresso for localization testing <br /> > kotest for unit testing <br /> > Manual Testing <br /> > lint for codestyle testing |
 | API | Postman |
 
 
