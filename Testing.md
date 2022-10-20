@@ -20,6 +20,7 @@ Provide Tools
 | Android App|  > Kaspresso for localization testing <br /> > kotest for unit testing <br /> > Manual Testing <br /> > lint for codestyle testing |
 | API | Postman |
 | Frontend | Selenium |
+| Backend | Go built-in Unit Tests + self-written e2e tests|
 
 
 
