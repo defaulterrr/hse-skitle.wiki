@@ -1,7 +1,7 @@
 ## 1 
 | Test-case description  | Test Steps | Test data | Expected results |
 | ------------- | ------------- | ------------- | ------------- |
-| Unit Test  | > Test small pieces of logic for each use-case with the help of unit testing <br /> > Test localization details  |
+| Unit Test  |  | | |
 
 
 Based on SRS provide Functional Testing and Non Functional Testing:
