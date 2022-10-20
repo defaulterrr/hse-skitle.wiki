@@ -1,4 +1,9 @@
 ## 1 
+| Test-case description  | Test Steps | Test data | Expected results |
+| ------------- | ------------- | ------------- | ------------- |
+| Unit Test  | > Test small pieces of logic for each use-case with the help of unit testing <br /> > Test localization details  |
+
+
 Based on SRS provide Functional Testing and Non Functional Testing:
 Read and understand the software project documentation/guides, SRS. 
 Draft Test cases that cover Basic Requirements mentioned in the documentation.
@@ -11,20 +16,21 @@ Once bugs are fixed, again execute the failing test cases to verify they pass.
 Based on Levels of Testing:  provide Unit testing, Integration testing, System testing, Validation testing
 
 ## 3
-Based on Testing Type: provide examples
+Based on Testing Type: provide examples \
 ![image](https://user-images.githubusercontent.com/49614279/197003586-29a55ed8-a162-43fe-946b-cf45686f9d9b.png)
-| Type of testing  | Examples |
+| Type of testing  | Examples Android |
 | ------------- | ------------- |
-| Unit Test  | Content Cell  |
-| API Test | Content Cell  |
+| Unit Test  | > Test small pieces of logic for each use-case with the help of unit testing <br /> > Test localization details  |
+| API Test | Input-output tests for API  |
 | Integration Test | Content Cell  |
 | System Test | Content Cell  |
-| Install/uninstall Testing | Content Cell  |
-| Agile Testing | Content Cell  |
+| Install/uninstall Testing | testing applications for the possibility of removing the application and the system's response to the installation (appearance of a new user) / removal of the application  |
 
 
 ## 4
 Provide Tools
+Kaspresso for localization testing <br /> kotest for unit testing
+Postman for API
 
 ## 5
 Report (how to fix, how to find, how to minimize)
