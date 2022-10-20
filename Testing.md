@@ -4,12 +4,12 @@
 | Unit Test  |  | | |
 
 
-Based on SRS provide Functional Testing and Non Functional Testing:
-Read and understand the software project documentation/guides, SRS. 
-Draft Test cases that cover Basic Requirements mentioned in the documentation.
-Review and baseline the test cases with Team 
-Execute the test cases 
-Report bugs.
+Based on SRS provide Functional Testing and Non Functional Testing: \
+Read and understand the software project documentation/guides, SRS. \
+Draft Test cases that cover Basic Requirements mentioned in the documentation. \
+Review and baseline the test cases with Team \
+Execute the test cases \
+Report bugs. \
 Once bugs are fixed, again execute the failing test cases to verify they pass.
 
 ## 2
