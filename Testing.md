@@ -37,4 +37,4 @@ Postman for API
 Report (how to fix, how to find, how to minimize)
 
 ## 6
-Conclusion
+Conclusion (how to minimize time, bugs,  in next project, based on experience)
