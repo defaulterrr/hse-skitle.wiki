@@ -1,4 +1,4 @@
-![photo_2022-09-28_19-58-50](https://user-images.githubusercontent.com/113180456/193795122-3faed962-7ced-4aec-87e6-93b919983795.jpg)
+![image](https://user-images.githubusercontent.com/49614279/197363678-45f6f1f3-a19f-42b2-9e56-9d88a12feb8b.png)
 
 1. Task creation
  
