@@ -26,4 +26,4 @@ They don't have to spend their free time on this, as it is limited
 ## Value proposition canvas
 ![Oleg-jtbd](https://user-images.githubusercontent.com/113180456/193812959-bb0b7171-a070-4930-99a7-9865914c3768.png)
 ## JTBD
-![Oleg-jtbd](https://user-images.githubusercontent.com/113180456/193813422-a92aa3f4-f2e2-48a1-87cf-af95255b1b0e.jpg)
+![V-NAPAmjQ4mQ1bkRjWe8drcgkPV9JxVQXSnGjxiqKuudAl41qtMiHZjm6kUUzCC3ckotpUh7QMCkXkfHsCRvI2b2](https://user-images.githubusercontent.com/113180456/197387744-3f8e4b86-7469-47bf-85de-ad0421f9732a.jpg)
