@@ -7,4 +7,7 @@ In the case of "approved" task is going to be published and goes into "Published
 ##### Published
 After publishing task waiting for his master and could goes just into the "In progress" state.
 ##### In Progress
+If repaired was failed by cancelling an appointment, for example, or task could be too difficult for the master, task state returns into "Published" state.
+In case of successful repair, task state updates to "Fixed" state
 ##### Fixed
+If everyone is happy with the repair, then task will be closed. Otherwise, state will be returned to "In progress".
