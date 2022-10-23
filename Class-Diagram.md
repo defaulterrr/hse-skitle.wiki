@@ -39,3 +39,6 @@ The verification process of the master in accordance with his documents, gives t
 #### Class Moderator
 Moderates a created/edited task, approves or declines it, as the result of approving creates TaskSchedule.
 
+## Detailed behavior
+
+![Uploading photo_2022-10-23_01-25-00.jpg…]()
