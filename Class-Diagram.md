@@ -40,5 +40,5 @@ The verification process of the master in accordance with his documents, gives t
 Moderates a created/edited task, approves or declines it, as the result of approving creates TaskSchedule.
 
 ## Detailed behavior
+![photo_2022-10-23_01-25-00](https://user-images.githubusercontent.com/113180456/197388762-9cb68d7b-14fa-4ca0-a793-0efe489cc8cc.jpg)
 
-![Uploading photo_2022-10-23_01-25-00.jpg…]()
