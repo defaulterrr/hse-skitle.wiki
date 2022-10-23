@@ -28,7 +28,7 @@ Specialists respond to the task and sends a request to the client to make an app
 
 6. Appointment details
 
-When master has responded to the task, moderator approves appointment to provide the service. Users can use the chat to clarify the details of the task. Clients can change/cancel time of the appointment.
+When master has responded to the task to provide the service. Users can use the chat to clarify the details of the task. Clients can change/cancel time of the appointment.
 
 7. Consultation
 
