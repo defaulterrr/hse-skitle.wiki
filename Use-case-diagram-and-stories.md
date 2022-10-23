@@ -48,4 +48,5 @@ User is able to manipulate his account by updating his name, password or any oth
 Users, both the master and the client, leave feedback about each other and the process of receiving / providing the service.
 
 11. Manage feedback
+
 Edit text, rate or delete a feedback.
