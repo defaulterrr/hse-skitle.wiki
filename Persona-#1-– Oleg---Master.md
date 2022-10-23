@@ -1,16 +1,14 @@
-# Persona #1 – Oleg
+# Persona #2 – Oleg
 
 ## Bio
 
-32 years old, has his own business
+32 years old, provides electrician services
 
 ![This is Oleg](https://user-images.githubusercontent.com/50288780/192195046-50b9af8b-489d-4be5-b6d4-6deb7561278d.png)
 
-Oleg owns an apartment
+Oleg is a hard worker, intelligent and kind
 
-Oleg is hardest worker, intelligent and kind
-
-Oleg doesn’t have much free time
+Oleg doesn’t have regular customers
 
 ## Breakdown
 
