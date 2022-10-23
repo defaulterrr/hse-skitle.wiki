@@ -1,1 +1,10 @@
-![image](https://user-images.githubusercontent.com/49614279/197364607-a7e75e32-e356-45fb-97a1-19e1b6fe93f0.png)
+![image](https://user-images.githubusercontent.com/49614279/197382818-4b64b56a-e662-4157-b892-036e2f2705b6.png)
+
+Task could be in different states:
+##### Moderation
+After creation, moderator checks the task description, approved or reject the content.
+In the case of "approved" task is going to be published and goes into "Published" state. In the other case it's will be closed.
+##### Published
+After publishing task waiting for his master and could goes just into the "In progress" state.
+##### In Progress
+##### Fixed
