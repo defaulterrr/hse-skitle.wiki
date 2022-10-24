@@ -25,4 +25,5 @@ he can earn some money and work on his personal career
 ![Диаграмма без названия-Template drawio](https://user-images.githubusercontent.com/113180456/197532671-c582b15e-a2ee-41b1-a9ed-e4dca68a07bf.png)
 
 ## JTBD
-![V-NAPAmjQ4mQ1bkRjWe8drcgkPV9JxVQXSnGjxiqKuudAl41qtMiHZjm6kUUzCC3ckotpUh7QMCkXkfHsCRvI2b2](https://user-images.githubusercontent.com/113180456/197387744-3f8e4b86-7469-47bf-85de-ad0421f9732a.jpg)
+![UGwEdFMu_smP7750BnY1fnr-pLvVAzj1iIFTsWEYX4ydNYS6-rVmv9-HP_DnNlO-7gRVi_BBUVYjik0cnOisjL6E](https://user-images.githubusercontent.com/113180456/197535776-a54c9b15-abf2-4ecd-8e0f-b46515335be0.jpg)
+
