@@ -1,4 +1,4 @@
-# Persona #2 – Oleg
+# Persona #2 – Oleg  - Master
 
 ## Bio
 
@@ -13,13 +13,13 @@ Oleg doesn’t have regular customers
 ## Breakdown
 
 ### When
-Oleg has something broken at home or needs help to solve a household problem
+Oleg doesn’t have stable job schedule
 
 ### They want
-To solve these problems as soon as possible
+to provide services in his free time
 
 ### So
-They don't have to spend their free time on this, as it is limited
+he can earn some money and work on his personal career
 
 ## Value proposition canvas
 ![Oleg-jtbd](https://user-images.githubusercontent.com/113180456/193812959-bb0b7171-a070-4930-99a7-9865914c3768.png)
