@@ -4,4 +4,4 @@ The result is a Story Map: all the user stories arranged in functional groups. T
 
 Story map for fixMe system 
 
-![image](https://user-images.githubusercontent.com/51544746/197367416-5fad4091-2033-4190-869a-4d67be699ab1.png)
+![storymap drawio (1)](https://user-images.githubusercontent.com/113180456/197815714-2c104b02-b380-4af8-bc10-a75aa587a886.png)
