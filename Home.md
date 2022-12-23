@@ -1,5 +1,10 @@
 Welcome to the hse-skitle wiki!
 
+Presentations:
+https://drive.google.com/drive/u/0/folders/1jtAiefblT0sXxPO3z22VVVC9-ObeVIat?ths=true
+Video  reports:
+https://disk.yandex.ru/client/disk/asd-skitle
+
 ## Project Statement
 Sometimes it's difficult for customers to find a proven specialist, people don't want to waste time analyzing a list of offers from specialists. 
 
